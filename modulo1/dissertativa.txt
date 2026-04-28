@@ -1,0 +1,28 @@
+2 - C) programação orientada a objetos, pois permite uma modelagem mais natural e eficiente das entidades
+e suas interações.
+
+3 - Pessoa:
+        nome:string
+        lista de livros: Livro[] (array de objetos do tipo Livro)
+    Emprestimo:
+        data de retirada: Date
+        data de devolução: Date
+        livro: Livro
+        usuário: Usuario
+    
+    Usuario:
+        idade: int
+        histórico de emprestimos: Emprestimo[]
+    Livro:
+        titulo:string
+        autor:Autor
+        gênero:string
+    Autor:
+        nacionalidade: string
+    
+Relações:
+1 autor é 1 Pessoa
+1 usuário é 1 Pessoa
+1 Livro possui 1 autor principal
+Cada autor pode escrever N livros
+Cada livro pode ser emprestado N vezes, mas pode estar em apenas 1 emprestimo por vez.
